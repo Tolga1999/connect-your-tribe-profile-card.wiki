@@ -10,6 +10,6 @@ Voor deze cycle hebben wij geen ontwerpkeuzes genomen, Ik heb mijn bestaande vis
 ## Bouwen
 
 ## Integreren
-Voor deze cycle heb ik integreren overgeslaan, ik heb mijn bestaande visitekaartje volledig lokaal gerunned.
+Voor deze cycle heb ik integreren overgeslagen, ik heb mijn bestaande visitekaartje volledig lokaal gerunned.
 
 ## Testen
