@@ -13,3 +13,4 @@ Voor deze cycle hebben wij geen ontwerpkeuzes genomen, Ik heb mijn bestaande vis
 Voor deze cycle heb ik integreren overgeslagen, ik heb mijn bestaande visitekaartje volledig lokaal gerunned.
 
 ## Testen
+Voor de testfase heb ik een simpele check gedaan waarin ik heb gekeken of alles goed loopt. Ik mijn lokale host gestart en gekeken of
